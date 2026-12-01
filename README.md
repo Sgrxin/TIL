@@ -17,6 +17,7 @@
 | 2026-11-21 | Rerank 重排：检索的第二道工序 | [阅读](notes/2026-11-21-rerank.md) |
 | 2026-11-23 | RAG 效果评估：评测集+双指标+单变量迭代 | [阅读](notes/2026-11-23-rag-evaluation.md) |
 | 2026-11-28 | 混合检索：向量+关键词双路召回与 RRF 融合 | [阅读](notes/2026-11-28-hybrid-search.md) |
+| 2026-12-01 | Prompt 工程三件套：角色、约束、示例 | [阅读](notes/2026-12-01-prompt-engineering.md) |
 
 ## 📁 结构
 
