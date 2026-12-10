@@ -19,6 +19,7 @@
 | 2026-11-28 | 混合检索：向量+关键词双路召回与 RRF 融合 | [阅读](notes/2026-11-28-hybrid-search.md) |
 | 2026-12-01 | Prompt 工程三件套：角色、约束、示例 | [阅读](notes/2026-12-01-prompt-engineering.md) |
 | 2026-12-06 | Agent vs Workflow：控制流在谁手里 | [阅读](notes/2026-12-06-agent-vs-workflow.md) |
+| 2026-12-10 | Function Calling 完整闭环 | [阅读](notes/2026-12-10-function-calling.md) |
 
 ## 📁 结构
 
