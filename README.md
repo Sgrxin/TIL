@@ -20,6 +20,7 @@
 | 2026-12-01 | Prompt 工程三件套：角色、约束、示例 | [阅读](notes/2026-12-01-prompt-engineering.md) |
 | 2026-12-06 | Agent vs Workflow：控制流在谁手里 | [阅读](notes/2026-12-06-agent-vs-workflow.md) |
 | 2026-12-10 | Function Calling 完整闭环 | [阅读](notes/2026-12-10-function-calling.md) |
+| 2026-12-17 | 上下文工程：装配决定上限 | [阅读](notes/2026-12-17-context-engineering.md) |
 
 ## 📁 结构
 
