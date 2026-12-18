@@ -21,6 +21,7 @@
 | 2026-12-06 | Agent vs Workflow：控制流在谁手里 | [阅读](notes/2026-12-06-agent-vs-workflow.md) |
 | 2026-12-10 | Function Calling 完整闭环 | [阅读](notes/2026-12-10-function-calling.md) |
 | 2026-12-17 | 上下文工程：装配决定上限 | [阅读](notes/2026-12-17-context-engineering.md) |
+| 2026-12-18 | 量化：Q4 为什么能让 14B 住进 12GB 显存 | [阅读](notes/2026-12-18-quantization.md) |
 
 ## 📁 结构
 
